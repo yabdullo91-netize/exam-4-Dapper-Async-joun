@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Vocuz9VX07E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Desktop\\SOFT CLUB\\5.PostgresSQL\\exam 4 SQL Dapper asybc\\exam 4 SQL Dapper asybc.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

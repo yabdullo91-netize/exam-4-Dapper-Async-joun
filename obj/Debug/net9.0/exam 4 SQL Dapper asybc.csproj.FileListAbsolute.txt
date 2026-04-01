@@ -1,0 +1,20 @@
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\exam 4 SQL Dapper asybc.exe
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\exam 4 SQL Dapper asybc.deps.json
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\exam 4 SQL Dapper asybc.runtimeconfig.json
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\exam 4 SQL Dapper asybc.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\exam 4 SQL Dapper asybc.pdb
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\Dapper.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\bin\Debug\net9.0\Npgsql.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.AssemblyInfo.cs
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 S.FC5B1494.Up2Date
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\refint\exam 4 SQL Dapper asybc.dll
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.pdb
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\exam 4 SQL Dapper asybc.genruntimeconfig.cache
+C:\Users\user\Desktop\SOFT CLUB\5.PostgresSQL\exam 4 SQL Dapper asybc\obj\Debug\net9.0\ref\exam 4 SQL Dapper asybc.dll
